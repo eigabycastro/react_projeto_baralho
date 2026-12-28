@@ -316,7 +316,7 @@ function TrucoPage() {
                   style={{ width: '100%', maxHeight: 220, objectFit: 'contain', borderRadius: 16 }}
                 />
 
-                <Button onClick={() => window.location.reload()}>
+                <Button onClick={() => startHand()}>
                   Mais uma rodada?
                 </Button>
               </div>
